@@ -18,4 +18,4 @@ Her klasör, belirli bir konuya odaklanan bağımsız bir örnek uygulamadır.
 ## Teknolojiler
 React Native · Expo · JavaScript / TypeScript
 
-> Not: Bu repo, React Native temellerini pratik ederek öğrenmek amacıyla oluşturulmuştur.
+> Not: Bu repo, React Native temellerini pratik yapma amacıyla oluşturulmuştur.
